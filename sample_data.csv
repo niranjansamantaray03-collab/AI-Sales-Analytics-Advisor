@@ -1,0 +1,12 @@
+Date,Product,Category,Price,Quantity,CustomerID
+2024-01-05,Headphones,Electronics,2500,2,C101
+2024-01-10,Shoes,Fashion,3200,1,C102
+2024-02-02,Laptop,Electronics,55000,1,C103
+2024-02-15,Tshirt,Fashion,900,3,C101
+2024-03-01,Phone,Electronics,22000,1,C104
+2024-03-11,Watch,Accessories,4500,2,C102
+2024-03-15,Bag,Accessories,1800,1,C105
+2024-04-01,Tablet,Electronics,30000,1,C106
+2024-04-09,Shoes,Fashion,3500,2,C101
+2024-04-20,Headphones,Electronics,4700,3,C107
+
